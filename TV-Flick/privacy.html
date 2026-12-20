@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root { color-scheme: light dark; }
+body { max-width: 46rem; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; font: 1rem/1.65 system-ui, sans-serif; }
+nav { display: flex; flex-wrap: wrap; gap: 1rem; border-bottom: 1px solid GrayText; padding-bottom: 1rem; }
+a { color: LinkText; overflow-wrap: anywhere; }
+h1 { line-height: 1.15; margin-block: 2rem .25rem; }
+h2 { font-size: 1.25rem; margin-block: 2rem .25rem; }
+code { overflow-wrap: anywhere; }
+</style>
+<title>Privacy Policy | TV Flick</title>
+<link rel="canonical" href="https://gghz007.github.io/Nullbit/TV-Flick/privacy.html">
+</head>
+<body>
+<nav aria-label="Main navigation"><a href="../">Nullbit</a><a href="index.html">TV Flick</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
+<main>
+<h1>Privacy Policy</h1>
+<p>Last updated <time datetime="2026-12-20">December 20, 2026</time></p>
+<p>This policy applies to the official TV Flick Windows and Android apps and this site, maintained by Nullbit.</p>
+<h2>Local library</h2>
+<p>TV Flick stores your library, watch marks, progress, favorites, source settings, and preferences on your device. Windows stores the library in the portable Local Database folder and uses per-user storage for caches, recovery files, and local diagnostics. Android uses Android-managed storage. Local exports go to a destination you choose. TV Flick does not upload its local crash logs or send its library to a TV Flick server. The Personal edition has no application advertising. The Commercial edition may request sponsored content from a configured feed and offer Premium subscriptions. The sponsored-content feed receives no Google account or library information from the app.</p>
+<h2>Google sign-in and synchronization</h2>
+<p>Google sign-in is optional. TV Flick requests <code>openid</code>, <code>email</code>, and <code>profile</code> to identify the connected account and display your name, email and photo, when available. It retains the email association in local backup settings. Google handles your password. Windows protects its session with Windows data protection. Android uses Google Play services for authorization and stores the local connection state.</p>
+<p>The <code>https://www.googleapis.com/auth/drive.appdata</code> scope lets TV Flick create, list, and read its own synchronization and backup files in its hidden Google Drive app folder. TV Flick cannot read other Drive files through this scope. The app reads its synchronization data and dated recovery versions. Backups may contain library metadata, watch history and progress, favorites, source settings, and optional artwork. OAuth tokens, API credentials, and resolved video stream URLs are excluded.</p>
+<p>Synchronization and restores travel between your device and Google Drive over HTTPS. When you opt in to Google Synchronization, the app exchanges library changes in the background while running and checks for changes at startup or resume. You can disable synchronization and independently export or restore local backups. Dated recovery versions are available through the Restore menu.</p>
+<h2>Google user data and other providers</h2>
+<p>TV Flick handles information received from Google APIs in accordance with the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements. Google account data is used for the connected profile and synchronization features. A configured Premium edition may also use a Google identity token to identify the subscription account to its entitlement service, verify a purchase and restore subscription access. Google Drive access and refresh tokens are excluded from subscription requests. TV Flick does not sell it, use it for advertising or AI training, or send it to video sources or metadata providers.</p>
+<p>TMDB receives searches and requests for metadata and artwork. External video sources, YouTube, and your selected download app may receive the requests or media information needed for the action you choose. Configured builds can request release information from GitHub or fetch signed filtering rules. Providers can see standard network information such as your IP address. GitHub Pages can log visitor IP addresses for security, as described in the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+<h2>Retention and deletion</h2>
+<p>Local data stays until you reset or remove it. Use Settings → Profile → Reset Library for the selected library data. Clear Android app storage or remove the Windows local database and per-user app data while TV Flick is closed for a broader reset. Delete local exports separately.</p>
+<p>Signing out removes the local sign-in session and disables synchronization. The stored email association can remain until local settings are cleared. You can revoke authorization in <a href="https://myaccount.google.com/connections">your Google Account connections</a>. To remove cloud backups, open Google Drive on a computer and look for the delete hidden app data option in Settings → Manage apps → TV Flick. <a href="https://developers.google.com/workspace/drive/api/guides/appdata">About the app-data folder</a>.</p>
+<h2>Contact and updates</h2>
+<p>Use the support email shown on TV Flick’s Google consent screen for private requests. This page carries the current revision date. We will update the disclosure and request new consent if required when Google data use changes materially.</p>
+</main>
+</body>
+</html>
