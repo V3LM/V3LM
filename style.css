@@ -11,14 +11,14 @@ a:focus-visible { outline: 2px solid #fff; outline-offset: 5px; }
 .wrap { width: min(100% - 40px, 950px); margin-inline: auto; }
 header { border-bottom: 1px solid #242424; }
 header .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 76px; }
-.brand { display: block; position: relative; width: 106px; height: 38px; overflow: hidden; }
-.brand img { position: absolute; width: 205%; height: auto; left: 50%; top: 50%; transform: translate(-50%, -50%); }
+.brand { display: block; position: relative; width: 120px; height: 26px; overflow: hidden; }
+.brand img { position: absolute; width: 200%; height: auto; left: 50%; top: 50%; transform: translate(-50%, -50%); }
 nav { display: flex; gap: 20px; font-size: .9rem; color: #c5c5c5; }
 nav a, footer a { text-decoration: none; }
 nav a:hover, footer a:hover { color: #fff; text-decoration: underline; }
 .hero { padding-block: clamp(56px, 10vw, 110px) 52px; }
-.hero-logo { display: block; position: relative; width: min(100%, 340px); aspect-ratio: 3 / 1; overflow: hidden; margin-block: 0 24px; }
-.hero-logo img { position: absolute; width: 205%; height: auto; left: 50%; top: 50%; transform: translate(-50%, -50%); }
+.hero-logo { display: block; position: relative; width: min(100%, 340px); aspect-ratio: 5 / 1; overflow: hidden; margin-block: 0 24px; }
+.hero-logo img { position: absolute; width: 200%; height: auto; left: 50%; top: 50%; transform: translate(-50%, -50%); }
 .lead { color: #b5b5b5; font-size: clamp(1rem, 2vw, 1.16rem); max-width: 620px; }
 h1, h2, p { margin-top: 0; }
 h1 { font-size: clamp(2rem, 5vw, 3.5rem); line-height: 1.1; letter-spacing: -.045em; }
